@@ -2,11 +2,11 @@ id,text,label,needs_review
 1,The app crashes every time I try to upload a profile picture.,bug_report,False
 2,Please add dark mode.,feature_request,False
 3,I was charged twice for my subscription.,billing_account,False
-4,Love the new design, it looks amazing.,praise,False
+4,"Love the new design, it looks amazing.",praise,False
 5,Notifications are not working for me.,bug_report,False
 6,It would be great if I could export my data as a CSV.,feature_request,False
 7,My login link keeps expiring immediately.,bug_report,False
-8,The support team was super helpful, thank you.,praise,False
+8,"The support team was super helpful, thank you.",praise,False
 9,I want a way to sort tasks by deadline.,feature_request,False
 10,I can't update my billing information.,billing_account,False
 11,This app is awesome.,praise,False
